@@ -1,0 +1,4 @@
+{
+    // Disable C/C++ error squiggles for this workspace
+    "C_Cpp.errorSquiggles": "disabled"
+}

@@ -21,7 +21,7 @@ endif
 TARGET = pomodoro_raylib
 
 # Source file
-SOURCE = src/pomodoro_raylib.c
+SOURCE = pomodoro_raylib.c
 
 # Default target - build Raylib version
 all: $(TARGET)
